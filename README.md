@@ -6,6 +6,9 @@ Find a keyset page strictly after a cursor in sorted keys. This Blyx library is 
 
 Offset pagination on changing data can repeat records. Validate the ordered key and return the final emitted key for the next request. [PostgreSQL, ordered pagination](https://www.postgresql.org/docs/current/queries-limit.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-pagecursor](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-pagecursor.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-pagecursor)
+
 ## Install and run
 
 Install [Blyx 0.2.1](https://www.blyx-lang.space/download) with a Rust toolchain and host linker for native builds.
